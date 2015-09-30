@@ -1,4 +1,4 @@
-![Screenshot1]([URL=http://www.picshare.ru/view/6787960/][IMG]http://www.picshare.ru/uploads/150930/4K9E8SR15B.jpg[/IMG][/URL])
+![Screenshot](http://www.picshare.ru/view/6787960/)
 
 Игра - космическая аркадная стрелялка, исключительно учебная версия - текстуры взяты из стратегии _Starcraft:Brood War_. 
 Игра происходит за флагманский представитель человеческого флота _Battlecruiser_, в качестве союзных кораблей - _Wraith_ - помогают отстреливаться, следуют за флагманом.
