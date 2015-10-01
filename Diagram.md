@@ -1,1 +1,1 @@
-http://i.piccy.info/i9/3e3b0996a285bcea2a080005c3aaac50/1443723791/181208/955896/starka.png
+![UML diagram](http://i.piccy.info/i9/3e3b0996a285bcea2a080005c3aaac50/1443723791/181208/955896/starka.png)
